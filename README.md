@@ -1,5 +1,7 @@
 # getoolkit-mcp
 
+[![M8ven Verified](https://m8ven.ai/badge/mcp/qwehkkk/getoolkit-mcp?variant=verified)](https://m8ven.ai/mcp/qwehkkk/getoolkit-mcp)
+
 Deterministic developer utilities as [Model Context Protocol](https://modelcontextprotocol.io) tools. Companion to [getoolkit.com](https://getoolkit.com) — the same algorithms the web tools run, callable from Claude Desktop, Claude Code, Cursor, or any MCP-compatible client.
 
 **Zero network calls at runtime. No API keys. Every result is computed locally and reproducible.**
