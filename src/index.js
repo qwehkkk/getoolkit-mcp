@@ -32,6 +32,12 @@ server.registerTool(
       "Compute the hash digest of a UTF-8 string using MD5, SHA-1, SHA-256, or SHA-512. " +
       "Deterministic and local. MD5 and SHA-1 are provided for legacy checksums only — " +
       "both are broken for security purposes; use sha256 as the default.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false
+    },
     inputSchema: {
       algorithm: z.enum(HASH_ALGOS).describe("Hash algorithm"),
       text: z.string().describe("UTF-8 text to hash"),
@@ -62,6 +68,12 @@ server.registerTool(
       "Bidirectional Unix timestamp converter. Pass a number (seconds or milliseconds since " +
       "the Unix epoch) to get ISO 8601 and UTC strings; pass a date string to get the epoch " +
       "in both seconds and milliseconds. Local, timezone-aware via the host clock.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false
+    },
     inputSchema: {
       value: z.union([z.number(), z.string()]).describe(
         "Epoch number (seconds or milliseconds, auto-detected by magnitude) or a parseable date string"
@@ -121,6 +133,12 @@ server.registerTool(
     description:
       "Generate one or more random UUID version 4 identifiers (RFC 9562) using the host " +
       "CSPRNG. Universally unique without a coordination service.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: false,
+      openWorldHint: false
+    },
     inputSchema: {
       count: z.number().int().min(1).max(100).default(1).describe("How many UUIDs to generate")
     },
@@ -147,6 +165,12 @@ server.registerTool(
     description:
       "Encode UTF-8 text to Base64 (or URL-safe Base64) or decode Base64 back to text. " +
       "URL-safe mode swaps +/ for -_ and strips padding, as used in JWTs.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false
+    },
     inputSchema: {
       mode: z.enum(["encode", "decode"]),
       text: z.string().describe("Text to encode, or Base64 to decode"),
@@ -193,6 +217,12 @@ server.registerTool(
       "Percent-encode or decode text. Component mode (default) escapes reserved characters " +
       "like & = ? for embedding in a single URL parameter; full mode only escapes spaces " +
       "and non-URI characters.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false
+    },
     inputSchema: {
       mode: z.enum(["encode", "decode"]),
       text: z.string(),
