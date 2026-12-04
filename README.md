@@ -63,6 +63,8 @@ AI agents frequently need deterministic encoding and hashing done *for* them ins
 
 The web version of every tool is at [getoolkit.com](https://getoolkit.com) (no signup, no tracking).
 
+**Field report:** [From Unclaimed to Verified Publisher: how this server went from Grade C to Verified Publisher on the M8ven Trust Index](https://getoolkit.com/guides/from-unclaimed-to-verified-publisher) — the exact steps, token traps, and monitoring setup.
+
 ## Verify
 
 ```bash
