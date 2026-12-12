@@ -1,6 +1,7 @@
 {
   "name": "getoolkit-mcp",
   "version": "0.1.0",
+  "mcpName": "io.github.qwehkkk/getoolkit-mcp",
   "description": "Deterministic developer utilities (hash, Unix timestamp, UUID v4, Base64, URL encoding) as MCP tools. Local, no network, no API keys. Companion to getoolkit.com.",
   "license": "MIT",
   "type": "module",

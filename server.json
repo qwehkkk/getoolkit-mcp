@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.qwehkkk/getoolkit-mcp",
+  "description": "Deterministic developer utilities (hash, timestamp, UUID, base64, URL encoding) as local MCP tools.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/qwehkkk/getoolkit-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://getoolkit.com",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "getoolkit-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
